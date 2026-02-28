@@ -7,4 +7,9 @@ __pycache__/
 .env
 .venv/
 venv/
+env/
 .DS_Store
+*.egg-info/
+dist/
+build/
+.streamlit/
